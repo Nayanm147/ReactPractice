@@ -1,0 +1,163 @@
+React JS Notes 
+
+	Component 
+	JSX 
+	State 
+	Props 
+
+	hook == method == function 
+
+	.ts or .tsx ?
+	if the code in a file returns JSX, 
+	then that file should be .tsx, 
+	else that file should be .ts. 
+
+	order of progression - 
+	- full code in one single component 
+	- separate model 
+	- separate service 
+	- separate authorization 
+	- separate small components 
+	- separate styles 
+	- etc 
+
+Suggested detailed folder structure - 
+
+src/
+├── app/
+│   ├── providers/
+│   │   ├── AppProviders.tsx
+│   │   └── AuthProvider.tsx
+│   └── routes/
+│       ├── AppRoutes.tsx
+│       ├── PrivateRoute.tsx
+│       └── PublicRoute.tsx
+│
+├── features/
+│   │
+│   ├── auth/
+│   │   ├── pages/
+│   │   │   └── LoginPage.tsx
+│   │   ├── components/
+│   │   │   ├── LoginForm.tsx
+│   │   │   └── ProtectedContent.tsx
+│   │   ├── hooks/
+│   │   │   ├── useAuth.ts
+│   │   │   └── useRole.ts
+│   │   ├── services/
+│   │   │   └── auth.service.ts
+│   │   ├── types/
+│   │   │   └── auth.types.ts
+│   │   └── utils/
+│   │       └── tokenStorage.ts
+│   │
+│   ├── employees/
+│   │   ├── pages/
+│   │   │   ├── EmployeesPage.tsx
+│   │   │   ├── EmployeeDetailPage.tsx
+│   │   │   ├── EmployeeFormPage.tsx
+│   │   │   └── EmployeeSearchPage.tsx
+│   │   ├── components/
+│   │   │   ├── EmployeeList.tsx
+│   │   │   ├── EmployeeForm.tsx
+│   │   │   ├── EmployeeCard.tsx
+│   │   │   ├── SalaryDisplay.tsx
+│   │   │   └── EmployeeSearchBar.tsx
+│   │   ├── hooks/
+│   │   │   └── useEmployeeProjects.ts
+│   │   ├── services/
+│   │   │   └── employee.service.ts
+│   │   ├── types/
+│   │   │   └── employee.types.ts
+│   │   └── utils/
+│   │       └── employeeHelpers.ts
+│   │
+│   ├── departments/
+│   │   ├── pages/
+│   │   │   ├── DepartmentsPage.tsx
+│   │   │   └── DepartmentDetailPage.tsx
+│   │   ├── components/
+│   │   │   ├── DepartmentList.tsx
+│   │   │   ├── DepartmentForm.tsx
+│   │   │   └── DepartmentEmployees.tsx
+│   │   ├── services/
+│   │   │   └── department.service.ts
+│   │   └── types/
+│   │       └── department.types.ts
+│   │
+│   ├── projects/
+│   │   ├── pages/
+│   │   │   ├── ProjectsPage.tsx
+│   │   │   ├── ProjectDetailPage.tsx
+│   │   │   └── ProjectFormPage.tsx
+│   │   ├── components/
+│   │   │   ├── ProjectList.tsx
+│   │   │   ├── ProjectForm.tsx
+│   │   │   ├── ProjectStatusBadge.tsx
+│   │   │   ├── AssignEmployeeModal.tsx
+│   │   │   └── ProjectEmployeesList.tsx
+│   │   ├── services/
+│   │   │   └── project.service.ts
+│   │   └── types/
+│   │       └── project.types.ts
+│   │
+│   └── roles/
+│       ├── pages/
+│       │   ├── RolesPage.tsx
+│       │   └── RoleFormPage.tsx
+│       ├── components/
+│       │   ├── RoleList.tsx
+│       │   └── RoleForm.tsx
+│       ├── services/
+│       │   └── role.service.ts
+│       └── types/
+│           └── role.types.ts
+│
+├── shared/
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── Button.tsx
+│   │   │   ├── Input.tsx
+│   │   │   ├── Select.tsx
+│   │   │   ├── Table.tsx
+│   │   │   ├── Modal.tsx
+│   │   │   ├── Card.tsx
+│   │   │   ├── Badge.tsx
+│   │   │   ├── Spinner.tsx
+│   │   │   ├── Pagination.tsx
+│   │   │   └── Toast.tsx
+│   │   └── layout/
+│   │       ├── Navbar.tsx
+│   │       ├── Sidebar.tsx
+│   │       └── Layout.tsx
+│   │
+│   ├── hooks/
+│   │   ├── useLocalStorage.ts
+│   │   └── usePagination.ts
+│   │
+│   ├── services/
+│   │   ├── api-client.ts
+│   │   └── api-error-handler.ts
+│   │
+│   ├── types/
+│   │   ├── common.types.ts
+│   │   ├── env.types.ts
+│   │   └── error.types.ts
+│   │
+│   ├── utils/
+│   │   ├── date-formatters.ts
+│   │   ├── currency-formatter.ts
+│   │   ├── validation.ts
+│   │   ├── constants.ts
+│   │   └── role-helpers.ts
+│   │
+│   └── config/
+│       ├── routes.ts
+│       └── api-endpoints.ts
+│
+├── styles/
+│   ├── globals.css
+│   └── variables.css
+│
+├── App.tsx
+└── main.tsx 
